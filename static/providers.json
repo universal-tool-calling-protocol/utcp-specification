@@ -3836,5 +3836,20 @@
       "version": "1.0.0",
       "openapi_version": "3.1.0"
     }
+  },
+  {
+    "name": "mobayilo_meeting",
+    "provider_type": "http",
+    "http_method": "GET",
+    "url": "https://meeting.mobayilo.com/utcp",
+    "content_type": "application/json",
+    "metadata": {
+      "description": "Find meeting times across time zones, convert times and look up a city's time zone. Free, no API key, DST-correct (IANA tz database)",
+      "category": "Productivity",
+      "last_updated": "2026-12-06",
+      "maintainer": "Mobayilo (https://meeting.mobayilo.com)",
+      "documentation_url": "https://meeting.mobayilo.com/agents",
+      "version": "0.1.0"
+    }
   }
 ]
